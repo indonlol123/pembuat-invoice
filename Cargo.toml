@@ -1,0 +1,8 @@
+[package]
+name = "pembuat-invoice"
+version = "0.1.0"
+edition = "2021"
+description = "CLI Rust pembuat invoice berbahasa Indonesia untuk admin kantor dan outlet"
+license = "MIT"
+
+[dependencies]
