@@ -58,3 +58,7 @@ cargo test
 ## Lisensi
 
 MIT
+
+## Versi Android
+
+Pembuat Invoice juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/pembuat-invoice/releases/latest), lalu pasang berkas `pembuat-invoice-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
